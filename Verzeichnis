@@ -1,0 +1,33 @@
+
+
+
+<body data-page="herzsport"><main><section><div class="w">
+<h1>Herzsport</h1><p>Training in ärztlich überwachten Gruppen für Menschen mit Herz-Kreislauf-Erkrankungen, mit Ausdauer-, Kraft- und Entspannungsübungen. [Arzt vor Ort, Ausstattung ergänzen]</p>
+<p><a class="btn" href="kurszeiten.html">Zu den Kurszeiten</a></p></div></section></main></body>
+kurszeiten.html
+
+
+<body data-page="kurszeiten"><main><section><div class="w">
+<h1>Kurszeiten</h1><div class="t"><table>
+<tr><th>Tag</th><th>Zeit</th><th>Kurs</th><th>Ort</th></tr>
+<tr><td>[Montag]</td><td>[18:00–19:00]</td><td>Rehasport</td><td>[Halle]</td></tr>
+<tr><td>[Mittwoch]</td><td>[17:00–18:00]</td><td>Herzsport</td><td>[Halle]</td></tr>
+</table></div></div></section></main></body>
+verein.html
+
+
+<body data-page="verein"><main><section><div class="w">
+<h1>Über den Verein</h1><p>Der 1. Rehasportverein Kamenz e. V. wurde [Jahr] gegründet. [Leitbild, Team und Qualifikationen der Übungsleiter ergänzen]</p>
+</div></section></main></body>
+aerzte.html
+
+<body data-page="aerzte"><main><section><div class="w">
+<h1>Informationen für Ärzte</h1>
+<ul><li>Verordnung auf Muster 56</li><li>Herzsport mit ärztlicher Anwesenheit</li><li>Rückfragen: [Telefon / E-Mail]</li></ul>
+</div></section></main></body>
+kontakt.html
+
+
+<body data-page="kontakt"><main><section><div class="w">
+<h1>Kontakt</h1><p>[Straße Nr.], [PLZ] Kamenz<br>Tel. [Telefon]<br><a href="mailto:[E-Mail]">[E-Mail]</a></p>
+<p>Sprechzeiten: [Zeiten]</p></div></section></main></body>
