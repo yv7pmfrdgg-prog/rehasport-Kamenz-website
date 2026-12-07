@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1. Rehasportverein Kamenz e. V.</title>
+<link rel="stylesheet" href="style.css"><script src="main.js" defer></script></head>
+<body data-page="index"><main>
+<section class="hero"><div class="w"><h1>Bewegung, die Sie stärkt.</h1>
+<p>Ärztlich verordneter Rehabilitations- und Herzsport in Kamenz, in der Gruppe und fachlich begleitet.</p>
+<a class="btn" href="kurszeiten.html">Kurszeiten ansehen</a></div></section>
+<section><div class="w g">
+<div class="c"><h2>Rehasport</h2><p>Für Orthopädie, Neurologie, Innere Medizin und mehr.</p><a href="rehasport.html">Mehr erfahren</a></div>
+<div class="c"><h2>Herzsport</h2><p>Sicheres Training nach Herzerkrankungen.</p><a href="herzsport.html">Mehr erfahren</a></div>
+<div class="c"><h2>Für Ärzte</h2><p>Verordnung und Zusammenarbeit.</p><a href="aerzte.html">Zur Info</a></div>
+</div></section></main></body></html>
