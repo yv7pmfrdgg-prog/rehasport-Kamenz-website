@@ -1,0 +1,12 @@
+const pages=[["index","Start"],["rehasport","Rehasport"],["herzsport","Herzsport"],
+["kurszeiten","Kurszeiten"],["verein","Verein"],["aerzte","Ärzte"],["kontakt","Kontakt"]];
+const cur=document.body.dataset.page;
+document.body.insertAdjacentHTML("afterbegin",
+`<header><div class="w bar"><a class="logo" href="index.html">1. Rehasportverein Kamenz</a>
+<button id="m" aria-label="Menü">☰</button><nav id="n">${pages.map(([f,t])=>
+`<a href="${f}.html"${f===cur?' class="on"':""}>${t}</a>`).join("")}</nav></div></header>`);
+document.body.insertAdjacentHTML("beforeend",
+`<footer><div class="w">1. Rehasportverein Kamenz e. V. · [Straße Nr.], [PLZ] Kamenz ·
+Tel. [Telefon] · <a href="mailto:[E-Mail]">[E-Mail]</a><br>
+<a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div></footer>`);
+document.getElementById("m").onclick=()=>document.getElementById("n").classList.toggle("open");
